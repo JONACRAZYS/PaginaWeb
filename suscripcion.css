@@ -1,0 +1,90 @@
+/* General */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: url('./imgs/suscripcion.jpg') no-repeat center center fixed;
+    background-size: cover;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Contenedor del formulario */
+.subscription-container {
+    width: 100%;
+    max-width: 400px;
+    padding: 20px;
+    margin: 0 auto;
+    background: rgba(255, 255, 255, 0.9); /* Fondo blanco semitransparente */
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+/* Título */
+.subscription-container h2 {
+    margin-bottom: 20px;
+    font-size: 1.8em;
+    color: #555;
+}
+
+/* Campos del formulario */
+.subscription-container form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.subscription-container label {
+    font-size: 1em;
+    color: #444;
+    text-align: left;
+}
+
+.subscription-container input {
+    padding: 10px;
+    font-size: 1em;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    width: 100%;
+    box-sizing: border-box;
+    transition: border-color 0.3s;
+}
+
+.subscription-container input:focus {
+    border-color: #0078d4;
+    outline: none;
+}
+
+/* Botón */
+.subscription-container button {
+    padding: 12px;
+    background-color: #0078d4;
+    color: #fff;
+    font-size: 1em;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.subscription-container button:hover {
+    background-color: #005bb5;
+}
+
+/* Mensajes */
+.subscription-container .message {
+    margin-top: 10px;
+    font-size: 0.9em;
+}
+
+.subscription-container .success {
+    color: #28a745;
+}
+
+.subscription-container .error {
+    color: #dc3545;
+}

@@ -1,0 +1,375 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Encabezado */
+header {
+    background-color: #333;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header .logo {
+    color: #fff;
+    font-size: 24px;
+    font-weight: bold;
+}
+.logo a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #ddd;
+}
+
+/* Banner */
+.banner {
+    background-image: url('./imgs/banner1.jpg'); /* Ruta de la imagen de fondo */
+    background-size: ;
+    background-position: center;
+    padding: 250px 20px;
+    text-align: left;
+    color: #fff;
+    padding-left: 200px;
+}
+
+
+.banner h2 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+
+.banner p {
+    font-size: 1.2em;
+    margin-bottom: 20px;
+    color: white;
+}
+
+.banner .btn {
+    background-color: #f78b2d;
+    color: #fff;
+    padding: 10px 20px;
+    text-decoration: none;
+    font-size: 18px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.banner .btn:hover {
+    background-color: #e0751c;
+}
+
+/* Suscripción */
+#suscripcion {
+    background-color: #f4f4f4;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+#suscripcion h2 {
+    font-size: 2em;
+    margin-bottom: 10px;
+}
+
+#suscripcion p {
+    font-size: 1.1em;
+    margin-bottom: 20px;
+}
+
+#suscripcion .btn {
+    background-color: #333;
+    color: #fff;
+    padding: 10px 20px;
+    text-decoration: none;
+    font-size: 18px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+#suscripcion .btn:hover {
+    background-color: #555;
+}
+
+/* Pie de Página */
+.footer {
+    background-color: rgba(0, 0, 0, 0.8);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    font-size: 1.5rem;
+}
+
+.footer .social-media {
+    margin: 20px 0;
+}
+
+.footer .social-media a img {
+    width: 40px;
+    margin: 0 10px;
+    transition: transform 0.3s;
+}
+
+.footer .social-media a img:hover {
+    transform: scale(1.2);
+}
+
+.footer p {
+    font-size: 1.2rem;
+    margin-top: 20px;
+}
+
+/* Estilos del menú desplegable */
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.dropbtn {
+    background-color: #333;
+    color: white;
+    padding: 10px;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #f9f9f9;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 1;
+}
+
+.dropdown-content a {
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+}
+
+.dropdown-content.show {
+    display: block; /* Muestra el menú cuando la clase "show" está activa */
+}
+
+
+
+    /* Contenedor principal */
+    .container {
+        padding: 20px;
+        max-width: 1200px;
+        margin: auto;
+    }
+
+    /* Contenedor de tutoriales */
+    .tutorial-container {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); /* Ajuste de columnas automáticas */
+        gap: 20px;
+    }
+
+    /* Tarjeta de cada tutorial */
+    .tutorial-card {
+        border: 1px solid #ddd;
+        padding: 15px;
+        text-align: center;
+        background-color: #f9f9f9;
+        cursor: pointer;
+        transition: transform 0.2s;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        border-radius: 8px;
+    }
+
+    .tutorial-card:hover {
+        transform: scale(1.05);
+    }
+
+    /* Imagen dentro de la tarjeta */
+    .tutorial-card img {
+        width: 100%;                /* Ocupa el ancho completo de la tarjeta */
+        height: 180px;              /* Altura fija para consistencia */
+        object-fit: cover;          /* Ajuste para que la imagen mantenga proporción */
+        border-radius: 5px;
+    }
+
+    /* Título dentro de la tarjeta */
+    .tutorial-card h3 {
+        margin-top: 10px;
+        font-size: 1.2em;
+        color: #333;
+    }
+
+/* banner reciclao para el sobre nosotros */
+.banner3 {
+    background-image: url('./imgs/fondo2.jpg'); /* Ruta de la imagen de fondo */
+    background-size: ;
+    background-position: center;
+    padding: 250px 20px;
+    text-align: left;
+    color: #fff;
+    padding-left: 200px;
+}
+
+.banner3 h2 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+
+.banner3 p {
+    font-size: 1.2em;
+    margin-bottom: 20px;
+    color: white;
+}
+.banner3 .btn {
+    background-color: #f78b2d;
+    color: #fff;
+    padding: 10px 20px;
+    text-decoration: none;
+    font-size: 18px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.banner3 .btn:hover {
+    background-color: #e0751c;
+}
+
+/* banner reciclao para el sobre nosotros */
+.banner4 {
+   /*  background-image: url('./imgs/fondoxd.jpg'); /* Ruta de la imagen de fondo */
+    background-size: ;
+    background-color: #2c9a90;
+    ba
+    background-position: center;
+    padding: 50px 20px;
+    text-align: left;
+    color: #fff;
+    padding-left: 200px;
+}
+
+.banner4 h2 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+
+.banner4 p {
+    filter: brightness(5);
+    font-size: 1.2em;
+    margin-bottom: 20px;
+    color: white;
+}
+.banner4 .btn {
+    background-color: #f78b2d;
+    color: #fff;
+    padding: 10px 20px;
+    text-decoration: none;
+    font-size: 18px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.banner4 .btn:hover {
+    background-color: #e0751c;
+}
+
+
+
+/* Estructura general de la página plantillatutorial */
+
+.container2 {
+    width: 80%;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+
+
+/* Imagen */
+.imagen {
+    width: 50%;
+    max-width: 500px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+/* Descripción / Instrucciones */
+.container2 p {
+    font-size: 1.2em;
+    color: #333;
+    margin-bottom: 30px;
+}
+
+/* Estilo del contenedor de video */
+.video-container {
+    margin-bottom: 30px;
+}
+
+/* Video placeholder en caso de que no haya video */
+.video-placeholder {
+    width: 100%;
+    height: 400px;
+    background-color: #ccc;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #666;
+    font-size: 1.5em;
+    border-radius: 8px;
+}
+
+/* Estilo para los botones debajo del video */
+.actions {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.actions button {
+    padding: 10px 20px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.actions button:hover {
+    background-color: #45a049;
+}
